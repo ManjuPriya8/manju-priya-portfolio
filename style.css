@@ -1,0 +1,2436 @@
+
+/* =================================
+   S MANJU PRIYA - GLOBAL STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #061329;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+:root {
+    --navy: #061329;
+    --navy-light: #0b2040;
+    --cyan: #00d4ff;
+    --pink: #ed91bd;
+    --white: #ffffff;
+    --muted: #b8c9dc;
+}
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(5, 17, 37, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 212, 255, 0.12);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    min-height: 75px;
+    padding: 15px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--cyan);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 650px;
+    max-width: 1400px;
+    margin: auto;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+
+    background:
+        radial-gradient(
+            ellipse at 75% 45%,
+            rgba(0, 155, 255, 0.19),
+            transparent 48%
+        ),
+        linear-gradient(135deg, #07162e, #0b2145);
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 580px;
+}
+
+.welcome {
+    color: var(--cyan);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.2;
+    margin: 22px 0 12px;
+}
+
+.hero-content h1 span {
+    background: linear-gradient(
+        90deg,
+        #00d4ff,
+        #ffffff,
+        #e89ac8
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-content h2 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: 35px;
+    background: linear-gradient(90deg, #ee91b6, #00bfff);
+    box-shadow: 0 5px 25px rgba(0, 191, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(0, 191, 255, 0.4);
+}
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+}
+
+.hero-visual img {
+    height: auto;
+    object-fit: contain;
+}
+
+.hero-visual .robot {
+    width: min(62%, 340px);
+    filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.4));
+    animation: robotFloat 4s ease-in-out infinite;
+}
+
+.hero-visual .robot {
+    width: 180px;
+    max-width: 45%;
+    left: 0;
+    bottom: 0;
+}
+
+
+/* Robot floating animation */
+
+@keyframes robotFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* =================================
+   COMMON SECTION STYLES
+================================= */
+
+.section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 800px;
+    margin: 0 auto 55px;
+}
+
+.section-heading > span {
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 18px 0;
+}
+
+.section-heading h2 span {
+    color: var(--cyan);
+}
+
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* =================================
+   PROJECTS SECTION
+================================= */
+
+.projects-section {
+    background: #061329;
+}
+
+.project-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    text-align: left;
+    padding: 35px;
+    background: linear-gradient(145deg, #102849, #09172e);
+    border: 1px solid rgba(0, 212, 255, 0.18);
+    border-radius: 18px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--cyan);
+}
+
+.project-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.project-tag {
+    display: inline-block;
+    color: var(--cyan);
+    font-size: 12px;
+    border: 1px solid rgba(0, 212, 255, 0.4);
+    border-radius: 20px;
+    padding: 7px 14px;
+}
+
+
+/* =================================
+   SKILLS SECTION
+================================= */
+
+.skills-section {
+    background: #091a35;
+}
+
+.skills-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    min-height: 190px;
+    padding: 28px 18px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+    transition: transform 0.35s ease, border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.skill-card:hover {
+    border-color: var(--cyan);
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.16);
+}
+
+.skill-icon {
+    font-size: 34px;
+    margin-bottom: 16px;
+    transition: transform 0.35s ease;
+}
+
+.skill-card:hover .skill-icon {
+    transform: scale(1.15) rotate(5deg);
+}
+
+.skill-card h3 {
+    color: #ffffff;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   EXPERIENCE SECTION
+================================= */
+
+.experience-section {
+    background: #061329;
+}
+
+.timeline {
+    max-width: 750px;
+    margin: auto;
+    text-align: left;
+    border-left: 2px solid var(--cyan);
+    padding-left: 35px;
+}
+
+.timeline-item {
+    position: relative;
+    padding: 10px 0 35px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -44px;
+    top: 15px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 15px var(--cyan);
+}
+
+.timeline-item h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* =================================
+   EDUCATION SECTION
+================================= */
+
+.education-section {
+    background: #091a35;
+}
+
+.education-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: #102849;
+    border: 1px solid rgba(0, 212, 255, 0.25);
+    border-radius: 15px;
+}
+
+.education-card h3 {
+    color: var(--cyan);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+
+/* PREMIUM CONTACT SECTION */
+
+.contact-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 45px 30px;
+    text-align: center;
+    background: rgba(255,255,255,0.045);
+    border: 1px solid rgba(32,217,255,0.25);
+    border-radius: 22px;
+    backdrop-filter: blur(12px);
+    transition: 0.35s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+    border-color: #20D9FF;
+    box-shadow: 0 0 30px rgba(32,217,255,0.15);
+}
+
+.contact-icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.contact-card h3 {
+    color: #ffffff;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #B8C9DC;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.contact-socials {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 28px;
+}
+
+.contact-socials a {
+    color: #20D9FF;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.contact-socials a:hover {
+    color: #ED91BD;
+}
+
+
+
+
+/* PREMIUM FOOTER */
+
+.footer {
+    position: relative;
+    padding: 55px 20px 25px;
+    text-align: center;
+    background: #030c1c;
+    border-top: 1px solid rgba(32,217,255,0.2);
+}
+
+.footer-logo {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.footer-logo span {
+    color: #20D9FF;
+}
+
+.footer > p {
+    color: #B8C9DC;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.footer-links a {
+    color: #B8C9DC;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #20D9FF;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.footer-bottom p {
+    color: #8799B1;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.back-to-top {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #20D9FF;
+    border-radius: 50%;
+    color: #20D9FF;
+    text-decoration: none;
+    font-size: 24px;
+    transition: 0.3s ease;
+}
+
+.back-to-top:hover {
+    background: #20D9FF;
+    color: #061329;
+    box-shadow: 0 0 18px rgba(32,217,255,0.5);
+}
+
+@media (max-width: 600px) {
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 70px 5%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 20px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-visual {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .hero-visual .robot {
+        width: 58%;
+    }
+
+    .hero-visual .character {
+        width: 36%;
+    }
+
+    .section {
+        padding: 75px 20px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project-card {
+        padding: 25px;
+    }
+}
+
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        90deg, transparent, #00d4ff, transparent
+    );
+    transition: left 0.5s ease;
+}
+
+.project-card:hover::before {
+    left: 100%;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: #00d4ff;
+    font-size: 13px;
+    font-weight: 700;
+}
+/* Hero character layout */
+.hero-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+
+.hero-visual .manju-character {
+    position: absolute;
+    width: 260px;
+    max-width: 35%;
+    height: auto;
+    right: -20px;
+    bottom: 0;
+    z-index: 5;
+    object-fit: contain;
+    animation: manjuFloat 3s ease-in-out infinite;
+}
+
+.hero-visual .robot {
+    position: relative;
+    z-index: 2;
+}
+@keyframes characterApproach {
+    0%, 100% {
+        transform: translateX(0) translateY(0);
+    }
+    50% {
+        transform: translateX(-12px) translateY(-6px);
+    }
+}
+
+.hero-visual .manju-character {
+    animation: characterApproach 4s ease-in-out infinite;
+}
+@keyframes characterApproach {
+    0%, 100% {
+        transform: translateX(0) translateY(0);
+    }
+    50% {
+        transform: translateX(-12px) translateY(-6px);
+    }
+}
+
+.hero-visual .manju-character {
+    animation: characterApproach 4s ease-in-out infinite;
+}
+@keyframes manjuFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-16px);
+    }
+}
+
+.hero-visual .manju-character {
+    animation: manjuFloat 3s ease-in-out infinite;
+}
+@keyframes manjuSway {
+    0%, 100% {
+        margin-left: 0;
+    }
+    50% {
+        margin-left: 5px;
+    }
+}
+
+.hero-visual .manju-character {
+    animation:
+        manjuFloat 3s ease-in-out infinite,
+        manjuSway 5s ease-in-out infinite;
+}
+.hero-visual::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(22, 139, 255, 0.25),
+        rgba(199, 125, 145, 0.08),
+        transparent 70%
+    );
+    filter: blur(25px);
+    z-index: 1;
+    animation: spotlightPulse 4s ease-in-out infinite;
+}
+
+@keyframes spotlightPulse {
+    0%, 100% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.15); opacity: 1; }
+}
+@keyframes characterReveal {
+    from {
+        opacity: 0;
+        transform: translateX(60px) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) translateY(0);
+    }
+}
+
+.hero-visual .manju-character {
+    animation:
+        characterReveal 1.5s ease-out both,
+        manjuFloat 3s ease-in-out 1.5s infinite;
+}
+@keyframes characterLanding {
+    0% {
+        transform: translateX(60px) scale(0.94);
+        opacity: 0;
+    }
+    75% {
+        transform: translateX(-5px) scale(1.02);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(0) scale(1);
+        opacity: 1;
+    }
+}
+/* Social media icons floating above robot's raised hand */
+.hero-visual {
+    position: relative;
+}
+
+.hand-social-icons {
+    position: absolute;
+    top: 5%;
+    left: 8%;
+    width: 190px;
+    height: 190px;
+    z-index: 10;
+    animation: handFloat 3s ease-in-out infinite;
+}
+
+.hand-social-icons .social {
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    box-shadow: 0 0 18px currentColor;
+}
+
+.instagram { top: 0; left: 74px; background: #E1306C; }
+.facebook { top: 30px; right: 5px; background: #1877F2; }
+.linkedin { top: 90px; right: 0; background: #0A66C2; }
+.youtube { bottom: 5px; left: 74px; background: #FF0000; }
+.pinterest { top: 90px; left: 0; background: #BD081C; }
+.google { top: 30px; left: 5px; background: #4285F4; }
+
+@keyframes handFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-12px) rotate(8deg); }
+}
+.hand-social-icons {
+    position: absolute;
+    width: 190px;
+    height: 190px;
+}
+
+.hand-social-icons::before {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 2px solid #20d9ff;
+    border-radius: 50%;
+    box-shadow:
+        0 0 12px #20d9ff,
+        inset 0 0 15px #168bff;
+    animation: aiOrbit 8s linear infinite;
+}
+
+.ai-core {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #702b75, #10152e);
+    border: 2px solid #e8a1b5;
+    box-shadow: 0 0 22px #168bff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    z-index: 2;
+}
+
+.ai-core strong {
+    font-size: 27px;
+}
+
+.ai-core small {
+    font-size: 7px;
+    letter-spacing: 1px;
+}
+
+@keyframes aiOrbit {
+    to { transform: rotate(360deg); }
+}
+
+.hand-social-icons {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    top: 5%;
+    left: 8%;
+}
+
+.hand-social-icons::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 2px solid #20d9ff;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #20d9ff;
+}
+
+.social-orbit {
+    position: absolute;
+    inset: 0px;
+    border: 2px solid #168bff;
+    border-radius: 50%;
+    animation: satelliteOrbit 12s linear infinite;
+}
+
+@keyframes satelliteOrbit {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+.social-orbit .social {
+    animation: keepUpright 12s linear infinite;
+}
+
+@keyframes keepUpright {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(-360deg); }
+}
+.hand-social-icons {
+    animation: handRingFloat 3s ease-in-out infinite;
+}
+
+@keyframes handRingFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-18px);
+    }
+}
+.hand-social-icons::after {
+    content: "";
+    position: absolute;
+    width: 3px;
+    height: 35px;
+    left: 50%;
+    bottom: -30px;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to bottom,
+        #20d9ff,
+        transparent
+    );
+    box-shadow: 0 0 12px #20d9ff;
+    opacity: 0.8;
+    animation: energyPulse 1.8s ease-in-out infinite;
+}
+
+@keyframes energyPulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+.hand-social-icons::before {
+    box-shadow:
+        0 0 10px #20d9ff,
+        0 0 25px rgba(32, 217, 255, 0.6),
+        inset 0 0 15px rgba(32, 217, 255, 0.25);
+    background: radial-gradient(
+        circle,
+        rgba(22, 139, 255, 0.08),
+        transparent 70%
+    );
+}
+
+.social-orbit {
+    box-shadow:
+        0 0 12px rgba(22, 139, 255, 0.7),
+        inset 0 0 12px rgba(22, 139, 255, 0.2);
+}
+.social-orbit::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    border-top-color: #20d9ff;
+    border-right-color: rgba(199, 125, 145, 0.7);
+    filter: drop-shadow(0 0 8px #20d9ff);
+    animation: lightSweep 4s linear infinite;
+}
+
+@keyframes lightSweep {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.social-orbit .social {
+    box-shadow:
+        0 0 8px rgba(32, 217, 255, 0.6),
+        0 0 16px rgba(22, 139, 255, 0.35);
+    border: 1px solid rgba(32, 217, 255, 0.8);
+    transition: box-shadow 0.3s ease;
+}
+
+.social-orbit .social:hover {
+    box-shadow:
+        0 0 15px #20d9ff,
+        0 0 28px #168bff;
+}
+.ai-core {
+    animation: aiPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes aiPulse {
+    0%, 100% {
+        box-shadow: 0 0 12px #20d9ff,
+                    inset 0 0 10px rgba(32, 217, 255, 0.3);
+        transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+        box-shadow: 0 0 25px #20d9ff,
+                    0 0 40px rgba(22, 139, 255, 0.5),
+                    inset 0 0 18px rgba(32, 217, 255, 0.5);
+        transform: translate(-50%, -50%) scale(1.06);
+    }
+}
+.ai-core strong {
+    background: linear-gradient(
+        90deg,
+        #20d9ff,
+        #ffffff,
+        #168bff,
+        #20d9ff
+    );
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: aiShimmer 3s linear infinite;
+}
+
+@keyframes aiShimmer {
+    to {
+        background-position: 200% center;
+    }
+}
+.social-orbit .social {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(7, 21, 45, 0.9);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    backdrop-filter: blur(8px);
+}
+@media (max-width: 768px) {
+    .hand-social-icons {
+        width: 160px;
+        height: 160px;
+        top: 8%;
+        left: 5%;
+    }
+
+    .social-orbit .social {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .ai-core {
+        width: 65px;
+        height: 65px;
+    }
+}
+/* Refined hologram positioning */
+.hand-social-icons {
+    z-index: 4;
+}
+
+/* Keep the character visible above the hero background */
+.manju-character {
+    z-index: 5;
+}
+
+
+/* =====================================
+   S MANJU PRIYA - HERO ANIMATION UPDATE
+===================================== */
+
+/* Robot floating animation */
+.hero-visual .robot {
+    animation: robotHover 4s ease-in-out infinite,
+               robotGlow 3s ease-in-out infinite alternate;
+    transform-origin: center;
+    will-change: transform, filter;
+}
+
+@keyframes robotHover {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-15px) rotate(2deg);
+    }
+}
+
+@keyframes robotGlow {
+    from {
+        filter: drop-shadow(0 0 15px rgba(0, 212, 255, 0.35));
+    }
+    to {
+        filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.8));
+    }
+}
+
+/* Manju character gentle floating */
+.hero-visual .character,
+.hero-visual .manju-character {
+    animation: manjuEntrance 1.4s ease-out both,
+               manjuHover 4s ease-in-out 1.4s infinite;
+    transform-origin: center bottom;
+}
+
+@keyframes manjuEntrance {
+    from {
+        opacity: 0;
+        transform: translateX(35px) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) translateY(0);
+    }
+}
+
+@keyframes manjuHover {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+/* Glowing background spotlight */
+.hero-visual::before {
+    animation: heroSpotlight 4s ease-in-out infinite;
+}
+
+@keyframes heroSpotlight {
+    0%, 100% {
+        opacity: 0.55;
+        transform: scale(0.95);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .hero-visual .robot,
+    .hero-visual .character,
+    .hero-visual .manju-character,
+    .hero-visual::before {
+        animation: none !important;
+    }
+}
+
+
+/* =====================================
+   SOCIAL MEDIA BRAND COLOURS
+===================================== */
+
+.social-orbit .social {
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.5);
+    box-shadow: 0 0 15px currentColor;
+    transition: all 0.3s ease;
+}
+
+/* Instagram */
+.social.instagram {
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+    color: #ffffff;
+}
+
+/* Facebook */
+.social.facebook {
+    background: #1877F2;
+    color: #ffffff;
+}
+
+/* LinkedIn */
+.social.linkedin {
+    background: #0A66C2;
+    color: #ffffff;
+}
+
+/* YouTube */
+.social.youtube {
+    background: #FF0000;
+    color: #ffffff;
+}
+
+/* Pinterest */
+.social.pinterest {
+    background: #E60023;
+    color: #ffffff;
+}
+
+/* Google */
+.social.google {
+    background: #ffffff;
+    color: #4285F4;
+}
+
+/* Hover glow */
+.social-orbit .social:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 12px currentColor,
+                0 0 25px rgba(0, 212, 255, 0.7);
+}
+
+
+/* =====================================
+   HERO CONTENT ENTRANCE ANIMATION
+===================================== */
+
+.hero-content .welcome {
+    animation: fadeSlideUp 0.8s ease-out both;
+}
+
+.hero-content h1 {
+    animation: fadeSlideUp 1s ease-out 0.2s both;
+}
+
+.hero-content h2 {
+    animation: fadeSlideUp 1s ease-out 0.4s both;
+}
+
+.hero-content p {
+    animation: fadeSlideUp 1s ease-out 0.6s both;
+}
+
+.hero-content .primary-btn {
+    animation: fadeSlideUp 1s ease-out 0.8s both,
+               buttonGlow 3s ease-in-out 1.8s infinite;
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes buttonGlow {
+    0%, 100% {
+        box-shadow: 0 5px 20px rgba(0, 191, 255, 0.2);
+    }
+    50% {
+        box-shadow: 0 5px 30px rgba(0, 191, 255, 0.65);
+    }
+}
+
+/* Button interaction */
+.primary-btn:hover {
+    transform: translateY(-5px) scale(1.04);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .hero-content .welcome,
+    .hero-content h1,
+    .hero-content h2,
+    .hero-content p,
+    .hero-content .primary-btn {
+        animation: none !important;
+    }
+}
+
+
+/* =================================
+   ABOUT SECTION PREMIUM EFFECTS
+================================= */
+
+.about-text {
+    animation: aboutFadeIn 1s ease both;
+    transition: border-color 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.about-text:hover {
+    border-color: rgba(32, 217, 255, 0.6);
+    box-shadow: 0 0 35px rgba(32, 217, 255, 0.15);
+}
+
+.about-highlights .highlight-card {
+    animation: aboutCardIn 0.8s ease both;
+    transition: all 0.35s ease;
+}
+
+.about-highlights .highlight-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.about-highlights .highlight-card:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.about-highlights .highlight-card:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.about-highlights .highlight-card:nth-child(4) {
+    animation-delay: 0.55s;
+}
+
+@keyframes aboutFadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes aboutCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-text,
+    .about-highlights .highlight-card {
+        animation: none !important;
+    }
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section {
+    padding: 100px 8%;
+    background: linear-gradient(
+        135deg,
+        #07152D,
+        #0B1F3A,
+        #10172D
+    );
+    position: relative;
+    overflow: hidden;
+}
+
+.about-section .section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.about-section .section-heading > span {
+    color: #20D9FF;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.about-section .section-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    margin-top: 15px;
+}
+
+.about-section .section-heading h2 span,
+.about-text h3 span {
+    color: #C77D91;
+}
+
+.about-content {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 25px;
+}
+
+.about-text {
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(32, 217, 255, 0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px rgba(22, 139, 255, 0.08);
+}
+
+.about-tag {
+    color: #20D9FF;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.about-text h3 {
+    color: #ffffff;
+    font-size: 30px;
+    margin: 18px 0;
+}
+
+.about-text p {
+    color: #C8D3E3;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.about-text .primary-btn {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.about-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.highlight-card {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(199, 125, 145, 0.3);
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-6px);
+    border-color: #20D9FF;
+    box-shadow: 0 0 20px rgba(32, 217, 255, 0.15);
+}
+
+.highlight-card span {
+    color: #20D9FF;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.highlight-card h4 {
+    color: #ffffff;
+    margin: 12px 0 8px;
+}
+
+.highlight-card p {
+    color: #C8D3E3;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 70px 6%;
+    }
+
+    .about-section .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-text {
+        padding: 25px;
+    }
+
+    .about-text h3 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   SKILLS ACCESSIBILITY
+================================= */
+
+@media (max-width: 500px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-card,
+    .skill-icon {
+        transition: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-text,
+    .about-highlights .highlight-card {
+        animation: none !important;
+    }
+}
+
+/* EXPERIENCE SECTION DETAILS */
+
+.experience-tag {
+    display: inline-block;
+    color: #20D9FF;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.timeline-item {
+    padding-bottom: 45px;
+}
+
+.timeline-item h3 {
+    color: #ffffff;
+}
+
+.timeline-item p {
+    max-width: 650px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 10px;
+}
+
+/* Temporarily hide confidential projects */
+
+/* =================================
+   MOBILE RESPONSIVE - HERO SECTION
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        min-height: auto;
+        padding: 110px 20px 40px;
+        overflow: hidden;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-visual {
+        position: relative;
+        width: 100%;
+        min-height: 360px;
+        margin-top: 25px;
+    }
+
+    .hero-visual .manju-character {
+        width: 190px;
+        max-width: 48%;
+        right: 0;
+        bottom: 0;
+    }
+
+    .hero-visual .character {
+        width: 180px;
+        max-width: 45%;
+        left: 0;
+        bottom: 0;
+    }
+}
+
+/* Smaller mobile screens */
+@media screen and (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-visual {
+        min-height: 300px;
+    }
+
+    .hero-visual .manju-character {
+        width: 155px;
+    }
+
+    .hero-visual .character {
+        width: 145px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .hero-visual {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 380px;
+        min-height: 380px;
+        margin-top: 25px;
+    }
+
+    .hero-visual .robot {
+        position: absolute;
+        width: 135px;
+        max-width: 42%;
+        height: auto;
+        left: 5px;
+        bottom: 15px;
+        z-index: 6;
+    }
+
+    .hero-visual .manju-character {
+        position: absolute;
+        width: 210px;
+        max-width: 58%;
+        height: auto;
+        right: 0;
+        bottom: 0;
+        z-index: 5;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero-visual {
+        height: 320px;
+        min-height: 320px;
+    }
+
+    .hero-visual .robot {
+        width: 115px;
+    }
+
+    .hero-visual .manju-character {
+        width: 175px;
+    }
+}
+
+/* =========================================================
+   FINAL HERO LAYOUT
+   These rules intentionally appear last to override older
+   duplicate hero declarations without changing other sections.
+========================================================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    flex: 0 0 48%;
+}
+
+.hero-visual {
+    position: relative;
+    flex: 1 1 52%;
+    min-width: 0;
+    min-height: 560px;
+    display: block;
+    overflow: visible;
+}
+
+/* Portrait: larger, anchored to the right */
+.hero-visual .manju-character {
+    position: absolute;
+    display: block;
+    width: clamp(320px, 29vw, 410px);
+    max-width: 62%;
+    height: auto;
+    right: -8px;
+    bottom: -2px;
+    z-index: 5;
+    object-fit: contain;
+    object-position: bottom center;
+    transform-origin: center bottom;
+    animation: manjuEntrance 1.4s ease-out both,
+               manjuHover 4s ease-in-out 1.4s infinite;
+}
+
+/* Robot: increased size */
+.hero-visual .robot {
+    position: absolute;
+    display: block;
+    width: clamp(210px, 19vw, 260px);
+    max-width: 45%;
+    height: auto;
+    left: 6%;
+    bottom: 235px;
+    z-index: 8;
+    object-fit: contain;
+    animation: robotHover 4s ease-in-out infinite,
+               robotGlow 3s ease-in-out infinite alternate;
+}
+
+
+/* AI social ring: above and slightly left of the robot */
+.hero-visual .hand-social-icons {
+    position: absolute;
+    width: clamp(190px, 18vw, 225px);
+    height: clamp(190px, 18vw, 225px);
+    top: 2%;
+    left: 15%;
+    z-index: 4;
+    animation: handRingFloat 3.5s ease-in-out infinite;
+}
+
+/* Keep the glow behind the images */
+.hero-visual::before {
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Tablet */
+@media (max-width: 950px) and (min-width: 651px) {
+    .hero {
+        gap: 15px;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero-visual {
+        min-height: 470px;
+    }
+
+    .hero-visual .manju-character {
+        width: 310px;
+        max-width: 65%;
+    }
+
+    .hero-visual .robot {
+        width: 175px;
+        left: 0;
+        bottom: 35px;
+    }
+
+    .hero-visual .hand-social-icons {
+        width: 175px;
+        height: 175px;
+        left: 8%;
+    }
+}
+
+/* Mobile: text first, then the three visuals together */
+@media (max-width: 650px) {
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 10px;
+        padding: 55px 20px 25px;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: none;
+        flex: none;
+        text-align: center;
+    }
+
+    .hero-content .welcome {
+        font-size: 11px;
+        letter-spacing: 2.5px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(30px, 8vw, 42px);
+        line-height: 1.18;
+        margin: 16px 0 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 17px;
+        margin-bottom: 12px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+    .hero-visual {
+        position: relative;
+        display: block;
+        flex: none;
+        width: 100%;
+        min-height: 390px;
+        height: 390px;
+        margin: 12px auto 0;
+    }
+
+    .hero-visual .manju-character {
+        width: 235px;
+        max-width: 58%;
+        right: 0;
+        bottom: 0;
+    }
+
+    .hero-visual .robot {
+        width: 155px;
+        max-width: 40%;
+        left: 2%;
+        bottom: 22px;
+    }
+
+    .hero-visual .hand-social-icons {
+        width: 165px;
+        height: 165px;
+        top: 0;
+        left: 3%;
+    }
+
+    .hand-social-icons .social {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .ai-core {
+        width: 64px;
+        height: 64px;
+    }
+
+    .ai-core strong {
+        font-size: 22px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+    .hero {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-visual {
+        height: 330px;
+        min-height: 330px;
+    }
+
+    .hero-visual .manju-character {
+        width: 195px;
+    }
+
+    .hero-visual .robot {
+        width: 130px;
+        bottom: 16px;
+    }
+
+    .hero-visual .hand-social-icons {
+        width: 145px;
+        height: 145px;
+    }
+}
+
+/* Keep motion accessible */
+@media (prefers-reduced-motion: reduce) {
+    .hero-visual .robot,
+    .hero-visual .manju-character,
+    .hero-visual .hand-social-icons {
+        animation: none !important;
+    }
+}
+
+
+/* DESKTOP HERO - FINAL SPACING ADJUSTMENT */
+
+@media (min-width: 951px) {
+
+    .hero-visual {
+        min-height: 620px;
+    }
+
+    .hero-visual .manju-character {
+        width: 125px;
+        max-width: 58%;
+        right: -5px;
+        bottom: 0;
+    }
+
+    .hero-visual .robot {
+        width: 245px;
+        max-width: 45%;
+        left: 1%;
+        bottom: 95px;
+    }
+
+    .hero-visual .hand-social-icons {
+        width: 210px;
+        height: 110px;
+        left: 5%;
+        top: 9%;
+    }
+}
+
+
+/* =====================================
+   ROBOT + AI RING + PORTRAIT SPACING
+===================================== */
+
+@media (min-width: 951px) {
+
+    /* Slightly reduce portrait size */
+    .hero-visual .manju-character {
+        width: 325px;
+        max-width: 58%;
+        right: -5px;
+        bottom: 0;
+    }
+
+    /* Raise robot and give it more space */
+    .hero-visual .robot {
+        width: 245px;
+        max-width: 45%;
+        left: 0;
+        bottom: 85px;
+        z-index: 6;
+    }
+
+    /* AI ring positioned near robot's raised hand */
+    .hero-visual .hand-social-icons {
+        width: 215px;
+        height: 215px;
+        left: 5%;
+        top: 5%;
+        z-index: 7;
+        animation: handRingFloat 3.5s ease-in-out infinite;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 950px) and (min-width: 651px) {
+    .hero-visual .robot {
+        width: 200px;
+        left: 0;
+        bottom: 35px;
+    }
+
+    .hero-visual .hand-social-icons {
+        width: 175px;
+        height: 175px;
+        left: 3%;
+        top: 2%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .hero-visual .robot {
+        width: 155px;
+        left: 2%;
+        bottom: 22px;
+    }
+
+    .hero-visual .hand-social-icons {
+        width: 165px;
+        height: 165px;
+        left: 3%;
+        top: 0;
+    }
+}
+
+/* Gentle AI ring movement */
+@keyframes handRingFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* FINAL ROBOT AND AI RING POSITION */
+
+@media (min-width: 951px) {
+
+    .hero-visual {
+        min-height: 620px;
+    }
+
+    /* Bigger robot */
+    .hero-visual .robot {
+        width: 275px;
+        max-width: 47%;
+        left: 0;
+        bottom: 35px;
+    }
+
+    /* AI ring closer to robot's raised palm */
+    .hero-visual .hand-social-icons {
+        width: 210px;
+        height: 210px;
+        left: 4%;
+        top: 12%;
+    }
+
+    /* Keep portrait unchanged */
+    .hero-visual .manju-character {
+        width: 350px;
+        max-width: 60%;
+        right: -5px;
+        bottom: 0;
+    }
+}
+
+/* Connect the rotating AI ring to robot's raised hand */
+
+@media (min-width: 951px) {
+    .hero-visual .hand-social-icons {
+        top: 9%;
+        left: 5%;
+        width: 210px;
+        height: 210px;
+        z-index: 7;
+    }
+
+    .hero-visual .robot {
+        z-index: 6;
+    }
+}
+
+
+/* DIGITAL PRIYAH - FINAL DESKTOP HERO POSITION */
+
+@media (min-width: 951px) {
+
+    /* Manju portrait */
+    .hero-visual .manju-character {
+        width: clamp(280px, 23vw, 325px);
+        max-width: 54%;
+        right: -8px;
+        bottom: 0;
+        z-index: 5;
+        object-fit: contain;
+        object-position: bottom center;
+    }
+
+    /* Robot: higher and slightly towards the ring */
+    .hero-visual .robot {
+        width: clamp(200px, 17vw, 235px);
+        max-width: 42%;
+        left: 6%;
+        bottom: 235px;
+        z-index: 6;
+        object-fit: contain;
+    }
+
+    /* AI social ring */
+    .hero-visual .hand-social-icons {
+        width: 215px;
+        height: 215px;
+        top: 2%;
+        left: 15%;
+        z-index: 7;
+    }
+}
+
+
+/* Robot: keep current position, bring it in front of ring */
+.hero-visual .robot {
+    width: clamp(200px, 17vw, 235px);
+    max-width: 42%;
+    left: 6%;
+    bottom: 265px;
+    z-index: 5;
+    object-fit: contain;
+}
+
+/* AI ring: position behind the robot */
+.hero-visual .hand-social-icons {
+    width: 215px;
+    height: 215px;
+    top: 2%;
+    left: 0%;
+    z-index: 10;
+}
+
+
+/* HERO TEXT - LARGER AND SLIGHTLY HIGHER */
+
+@media (min-width: 951px) {
+
+    .hero-content {
+        transform: translateY(-25px);
+    }
+
+    .hero-content .welcome {
+        font-size: 15px;
+        letter-spacing: 4px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(48px, 4.5vw, 64px);
+        line-height: 1.15;
+    }
+
+    .hero-content h2 {
+        font-size: 27px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+}
+/* Larger robot */
+.hero-visual .robot {
+    position: absolute;
+    display: block;
+    width: clamp(250px, 22vw, 290px);
+    max-width: 48%;
+    height: auto;
+    left: 6%;
+    bottom: 235px;
+    z-index: 8;
+    object-fit: contain;
+    animation: robotHover 4s ease-in-out infinite,
+               robotGlow 3s ease-in-out infinite alternate;
+}
+/* Move robot and AI ring slightly left */
+@media (min-width: 951px) {
+    .hero-visual .robot {
+        left: 2%;
+    }
+
+    .hero-visual .hand-social-icons {
+        left: -4%;
+    }
+}
+/* Animated Manju Priya name */
+.hero-content h1 span {
+    background: linear-gradient(
+        90deg,
+        #00eaff,
+        #ffffff,
+        #ff4fd8,
+        #00eaff
+    );
+    background-size: 300% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: nameShine 4s linear infinite;
+    filter: drop-shadow(0 0 8px rgba(0, 234, 255, 0.4));
+}
+
+@keyframes nameShine {
+    to {
+        background-position: 300% center;
+    }
+}
+
+/* Tagline entrance animation */
+.hero-content h2 {
+    animation: taglineReveal 1.2s ease-out both;
+    animation-delay: 0.5s;
+}
+
+@keyframes taglineReveal {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Hero description animation */
+.hero-content p {
+    animation: descriptionReveal 1.3s ease-out both;
+    animation-delay: 0.9s;
+}
+
+@keyframes descriptionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Let's Connect button hover animation */
+.primary-btn {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 234, 255, 0.4);
+}
+/* Priyah portrait hover effect */
+.hero-visual .manju-character {
+    transition: transform 0.5s ease, filter 0.5s ease;
+    transform-origin: center bottom;
+}
+
+.hero-visual .manju-character:hover {
+    transform: translateY(-8px) scale(1.04);
+    filter: drop-shadow(0 0 18px rgba(0, 234, 255, 0.45));
+}
+/* Center About Me text box */
+.about-content {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.about-text {
+    width: min(700px, 90%);
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* Subtle blue frame beneath Manju's portrait */
+@media (min-width: 951px) {
+    .hero-visual::after {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: -3px;
+        width: 330px;
+        height: 22px;
+        border-radius: 50%;
+        background: radial-gradient(
+            ellipse,
+            rgba(0, 174, 255, 0.35),
+            rgba(0, 174, 255, 0.12) 55%,
+            transparent 80%
+        );
+        filter: blur(7px);
+        z-index: 4;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+    }
+
+    .hero-visual:has(.manju-character:hover)::after {
+        opacity: 1;
+        filter: blur(9px);
+    }
+}
+
+/* Digital Auraah label over portrait cutout */
+.portrait-edge-label {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 325px;
+    max-width: 54%;
+    padding: 12px 0;
+    text-align: center;
+
+    color: #dffaff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(0, 35, 70, 0.95) 25%,
+        rgba(0, 55, 100, 0.95) 75%,
+        transparent
+    );
+
+    border-bottom: 1px solid rgba(0, 234, 255, 0.4);
+    text-shadow: 0 0 16px rgba(0, 234, 255, 0.7);
+
+    z-index: 11;
+    pointer-events: none;
+}
+
+
+/* Desktop Hero Typography Enhancement */
+@media (min-width: 951px) {
+
+    .hero-content .welcome {
+        font-size: 16px;
+        letter-spacing: 4px;
+        margin-bottom: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(54px, 4.8vw, 68px);
+        line-height: 1.15;
+        margin-bottom: 14px;
+    }
+
+    .hero-content h2 {
+        font-size: 29px;
+        line-height: 1.4;
+        margin-bottom: 16px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+        line-height: 1.9;
+        max-width: 540px;
+    }
+}
+/* Mobile hero spacing correction */
+@media (max-width: 650px) {
+
+    .hero-content .primary-btn {
+        position: relative;
+        z-index: 10;
+        margin-bottom: 20px;
+    }
+
+    .hero-visual {
+        margin-top: 30px;
+        min-height: 390px;
+        height: 390px;
+    }
+}
+
+/* =================================
+   PROJECTS SECTION - VISIBILITY FIX
+================================= */
+
+#projects {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+    overflow: visible;
+}
+
+#projects .project-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+#projects .project-card {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+@media (max-width: 650px) {
+    #projects .project-grid {
+        grid-template-columns: 1fr;
+    }
+}

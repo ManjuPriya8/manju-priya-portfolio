@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://manjupriya8.github.io/manju-priya-portfolio/sitemap.xml
